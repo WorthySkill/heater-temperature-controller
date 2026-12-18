@@ -1,0 +1,38 @@
+{
+  "identification": {
+    "start_c": 22.38,
+    "final_c": 58.24,
+    "rise_c": 35.86,
+    "level_63_c": 45.04,
+    "t63_s": 302.0,
+    "t63_from_recovered_curve_s": 298.72,
+    "dead_time_s": 55.0,
+    "tau_s": 247.0,
+    "K_dimensionless": 2.39
+  },
+  "model_error_on_step_test_rms_c": 0.52,
+  "stability": {
+    "stable": true,
+    "poles": [
+      "-0.0125+0.0123j",
+      "-0.0125-0.0123j",
+      "-0.0057+0.0000j"
+    ],
+    "kp_limit": 4.06,
+    "gain_margin": 4.1
+  },
+  "ziegler_nichols_pi": {
+    "Kp": 1.69,
+    "Ti_s": 183.0
+  },
+  "gains_used": {
+    "Kp": 1.0,
+    "Ki": 0.005
+  },
+  "simulated_run_with_logged_glitch_rms_c": 0.47,
+  "predicted_step_with_fixed_firmware": {
+    "overshoot_c": 0.0,
+    "settling_to_0.5c_s": 555.7,
+    "final_c": 50.0
+  }
+}
